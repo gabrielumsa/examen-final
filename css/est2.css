@@ -1,0 +1,79 @@
+
+.enlaces-internos {
+    display: flex;
+    justify-content: center;
+    background-color: #ffe082; /* Un tono amarillo más oscuro para resaltar */
+    border: 2px solid #000000;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 15px 0;
+}
+
+/* Estilo para los links de los enlaces internos */
+.enlaces-internos a {
+    color: #b71c1c; /* Un color rojo oscuro elegante */
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: background-color 0.3s;
+}
+
+/* Efecto cuando pasas el mouse por encima de los enlaces internos */
+.enlaces-internos a:hover {
+    background-color: #fffca2;
+    border-radius: 3px;
+}
+
+/* Separador visual entre los enlaces (|) */
+.enlaces-internos span {
+    color: #000000;
+    align-self: center;
+}
+
+/* Estilo para cada bloque de texto (Prehispánica, Fundación, Revolución) */
+.seccion-historia {
+    background-color: #97eba9;
+    border: 2px solid #000000;
+    padding: 15px;
+    margin-bottom: 20px;
+    text-align: left; /* Alineado a la izquierda para que el texto se lea bien */
+    box-shadow: 3px 3px 0px #000000; /* Sombra sólida estilo retro/examen */
+}
+
+/* Estilo para los títulos de cada época (h4) */
+.seccion-historia h4 {
+    color: #1b5e20; /* Color verde para combinar con el menú */
+    font-size: 18px;
+    margin-bottom: 8px;
+    border-bottom: 1px dashed #000000;
+    padding-bottom: 4px;
+}
+
+/* Estilo para los párrafos dentro de cada sección */
+.seccion-historia p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #333333;
+}
+
+/* Enlace de "Volver arriba" */
+.volver-arriba {
+    display: inline-block;
+    margin-top: 10px;
+    color: #555555;
+    font-size: 13px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.volver-arriba:hover {
+    text-decoration: underline;
+}
+.bloque-titulo {
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid #000000;
+    margin-bottom: 20px;
+}

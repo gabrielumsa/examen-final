@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen - Danzas de La Paz</title>
+    <link rel="stylesheet" href="../css/est2.css">
+</head>
+<body>
+
+    <div class="contenedor-examen">
+
+        <header class="bloque-titulo">
+            <h1>examen de Gabriel Condori</h1>
+        </header>
+
+        <main class="bloque-contenido">
+            <h2>CONTENIDO</h2>
+            <h3>Sección Danzas Tradicionales</h3>
+            
+            <div id="zona-formulario" class="seccion-historia">
+                <h4>Formulario de Ingreso</h4>
+                <p>Responde las preguntas para ver las danzas:</p>
+                <br>
+                <form id="formulario-danzas">
+                    <label>¿Cuál es tu nombre?</label><br>
+                    <input type="text" id="campo-nombre" required style="width: 100%; padding: 5px; margin: 5px 0;"><br><br>
+
+                    <label>¿Quieres ver las danzas tradicionales de La Paz?</label><br>
+                    <select id="campo-confirmar" style="width: 100%; padding: 5px; margin: 5px 0;">
+                        <option value="si">Sí, mostrar danzas</option>
+                        <option value="no">No</option>
+                    </select><br><br>
+
+                    <button type="submit" style="padding: 5px 15px; cursor: pointer;">Ingresar</button>
+                </form>
+            </div>
+
+            <div id="zona-resultado" class="seccion-historia" style="display: none;">
+                <h4 id="mensaje-bienvenida"></h4>
+                <p>Aquí tienes la lista de las danzas principales:</p>
+                <br>
+                <ul>
+                    <li><b>Morenada:</b> La danza pesada de los morenos.</li>
+                    <li><b>Caporales:</b> Danza ágil y de saltos enérgicos.</li>
+                    <li><b>Kullawada:</b> La danza de los antiguos hilanderos.</li>
+                </ul>
+            </div>
+        </main>
+
+        <nav class="bloque-menu">
+            <h3>menu:</h3>
+            <ul>
+                <li><a href="../index.html">1. bienvenida</a></li>
+                <li><a href="pag1.html">Historia</a></li>
+                <li><a href="pag2.html">Personajes</a></li>
+                <li><a href="pag3.html">Platos típicos</a></li>
+                <li><a href="pag4.html">Danzas</a></li>
+            </ul>
+        </nav>
+
+    </div>
+    <script src="../js/js1.js"></script>
+
+</body>
+</html>
